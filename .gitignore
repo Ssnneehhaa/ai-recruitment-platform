@@ -1,0 +1,30 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+node_modules/
+.next/
+*.pyc
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Local uploads / generated files
+uploads/
+backend/uploads/
+
+# Local test media
+test_reel.mp4
+*.mp4
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
